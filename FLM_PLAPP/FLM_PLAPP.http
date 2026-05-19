@@ -1,0 +1,6 @@
+@FLM_PLAPP_HostAddress = http://localhost:5216
+
+GET {{FLM_PLAPP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
